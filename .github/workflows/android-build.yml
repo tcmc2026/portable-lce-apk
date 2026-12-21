@@ -44,7 +44,7 @@ jobs:
 
       - name: Configure and compile with Meson
         run: |
-          meson setup build --cross-file android-arm64.txt
+          meson setup build --cross-file android-arm64.txt -Drenderer=gles
           meson compile -C build
 
       - name: Upload compiled libraries
